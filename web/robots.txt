@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://mft-acc.web.app/sitemap.xml
+
+# Disallow admin areas
+Disallow: /admin
+Disallow: /admin-panel

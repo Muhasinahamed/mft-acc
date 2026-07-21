@@ -1,0 +1,24 @@
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+    <meta name="description" content="MFT-ACCOUNTING — Modern accounting & tax services">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MFT-ACCOUNTING</title>
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0f172a">
+    <style>
+      html, body { height: 100%; }
+      body { margin: 0; background: #0f172a; }
+      #loading { display:flex; align-items:center; justify-content:center; height:100vh; color:white; font-family:system-ui, -apple-system, Roboto, Arial, sans-serif; }
+      .dot { width:10px; height:10px; border-radius:50%; background:white; margin:0 6px; animation: b 1.2s infinite; }
+      .dot:nth-child(2){ animation-delay:.2s } .dot:nth-child(3){ animation-delay:.4s }
+      @keyframes b { 0%,80%,100%{ transform:scale(0); } 40%{ transform:scale(1); } }
+    </style>
+  </head>
+  <body>
+    <div id="loading"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
+    <script src="flutter_bootstrap.js" async></script>
+  </body>
+</html>
